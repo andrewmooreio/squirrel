@@ -25,21 +25,21 @@
     "test:workers": "vitest run --project workers"
   },
   "devDependencies": {
-    "@biomejs/biome": "2.6.8",
-    "@cloudflare/vitest-plugin": "1.8.5",
-    "@cloudflare/workers-types": "5.20261119.1",
+    "@biomejs/biome": "2.6.12",
+    "@cloudflare/vitest-plugin": "1.13.2",
+    "@cloudflare/workers-types": "5.20261223.1",
     "@tailwindcss/cli": "4.3.5",
-    "@types/node": "26.6.6",
-    "basecoat-css": "1.1.0",
+    "@types/node": "26.6.12",
+    "basecoat-css": "1.5.2",
     "esbuild": "0.28.2",
     "htmx.org": "4.0.2",
     "tailwindcss": "4.3.5",
-    "typescript": "7.0.2",
-    "vitest": "5.1.1",
-    "wrangler": "4.165.0"
+    "typescript": "7.1.2",
+    "vitest": "5.1.2",
+    "wrangler": "4.177.0"
   },
   "dependencies": {
-    "@hono/node-server": "2.1.9",
+    "@hono/node-server": "2.2.0",
     "hono": "4.13.19"
   }
 }
